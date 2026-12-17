@@ -6,10 +6,12 @@ public class Player {
     private double y;
     private final double size = 24;
     private final double speed = 180;
+    private double health;
 
-    public Player(double startX, double startY){
+    public Player(double startX, double startY, double starthealth){
         x = startX;
         y = startY;
+        health = starthealth;
     }
 
     public void update(int horizontal, int vertical, double seconds, double canvasWidth, double canvasHeight) {
